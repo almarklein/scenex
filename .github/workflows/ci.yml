@@ -75,7 +75,7 @@ jobs:
         with:
           python-version: ${{ matrix.python-version }}
           enable-cache: true
-      - uses: pyvista/setup-headless-display-action@v4
+      - uses: pyvista/setup-headless-display-action@v5
         with:
           qt: true
       - name: Install llvmpipe and lavapipe for offscreen canvas
@@ -134,7 +134,7 @@ jobs:
         with:
           python-version: ${{ matrix.python-version }}
           enable-cache: true
-      - uses: pyvista/setup-headless-display-action@v4
+      - uses: pyvista/setup-headless-display-action@v5
         with:
           qt: ${{ matrix.gui == 'pyqt6' }}
       - name: Install llvmpipe and lavapipe for offscreen canvas
@@ -157,7 +157,7 @@ jobs:
           uv run --no-sync pytest --color=yes --nbval examples/*.ipynb
 
   upload_coverage:
-    if: always()
+    if: always() && github.repository == 'pyapp-kit/scenex'
     needs: [test]
     uses: pyapp-kit/workflows/.github/workflows/upload-coverage.yml@v2
     secrets:
