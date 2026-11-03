@@ -72,7 +72,7 @@ pygfx = [
     # Needed for per-material blending modes
     "pygfx>=0.13.0",
     # Needed to correctly resizes wx widgets
-    "rendercanvas @ http://github.com/pygfx/rendercanvas/archive/44ff82a3f6a1ac496ab31867a4f8f3501c03e10a.zip",
+    "rendercanvas @ http://github.com/pygfx/rendercanvas/archive/e32fbfe69d3fcbc61691854f9f6be79ea7527bb4.zip",
 ]
 vispy = ["vispy>=0.15.0", "pyopengl>=3.1"]
 # This extra is a mess!
